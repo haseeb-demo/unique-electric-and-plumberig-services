@@ -1,0 +1,7 @@
+# Demo by H
+
+## LLM Resources
+
+- [Full Content](/unique-electric-and-plumberig-services/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](http://localhost/unique-electric-and-plumberig-services/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](http://localhost/unique-electric-and-plumberig-services/robots.txt): Crawler rules and permissions.
